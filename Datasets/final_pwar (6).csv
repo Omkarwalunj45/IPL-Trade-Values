@@ -1,0 +1,336 @@
+,player,pWAR_scaled,pWAR_final_upscaled,pWAR,WAR_recent,team,role,salary,capped,overseas,auctionStatus,ipl_balls_wtd,t20i_balls_wtd,balls_eq,source,ipl_balls_faced,ipl_balls_bowled,bat_pos,bowl_phase,bowl_kind,bat_group,balls_recent,pWAR_base,chg,WAR,bowl_class,pWAR_corrected,note,pWAR_final
+0,Jasprit Bumrah,1.48,5.715,5.715,4.11,MI,Bowler,18.0,1,0,retained,1677.0,1357.0,1984.807317,IPL+T20I,20.0,852.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,805.0,6.0,-0.57,6.0,pace,5.715,,1.415
+1,Sunil Narine,1.321,5.1,5.1,3.86,KKR,Allrounder,12.0,1,1,retained,2158.0,0.0,2158.0,IPL only,446.0,812.0,2.0,Middle,spin bowler,Opener,900.0,5.24,-0.41,5.37,finger-spin,5.1,,1.152
+2,Bhuvneshwar Kumar,1.29,4.983,4.983,6.0,RCB,Bowler,10.75,1,0,retained,1901.0,0.0,1901.0,IPL only,80.0,914.0,9.0,Death+Powerplay,pace bowler,Tail,907.0,5.02,0.29,5.14,pace,4.983,,0.998
+3,Heinrich Klaasen,1.27,4.905,4.905,5.14,SRH,WK-Batter,23.0,1,1,retained,1834.0,216.0,1882.995122,IPL+T20I,892.0,,5.0,,,Middle,942.0,4.81,0.1,4.9,,4.905,,0.717
+4,Shreyas Iyer,1.152,4.45,4.45,4.36,PBKS,Batter,26.75,1,0,retained,1646.0,0.0,1646.0,IPL only,823.0,,4.0,,,Middle,823.0,4.4,-0.01,4.51,finger-spin,4.45,,0.736
+5,Abhishek Sharma,1.111,4.29,4.29,3.19,SRH,Allrounder,14.0,1,0,retained,1642.0,1671.0,2021.031707,IPL+T20I,694.0,137.0,2.0,Middle+Powerplay,spin bowler,Opener,811.0,4.53,-0.4,4.45,finger-spin,4.29,,0.873
+6,Sai Sudharsan,1.103,4.26,4.26,4.4,GT,Batter,8.5,1,0,retained,2314.0,0.0,2314.0,IPL only,1182.0,,1.0,,,Opener,1132.0,4.17,0.07,4.28,,4.26,,0.752
+7,Shubman Gill,1.093,4.22,4.22,4.23,GT,Batter,16.5,1,0,retained,2008.0,606.0,2145.458537,IPL+T20I,1001.0,,2.0,,,Opener,1007.0,4.19,0.01,4.24,,4.22,,0.808
+8,Jofra Archer,1.053,4.065,4.065,4.68,RR,Bowler,12.5,1,1,retained,1436.0,1351.0,1742.446341,IPL+T20I,71.0,516.0,8.0,Death+Middle+Powerplay,pace bowler,Lower,849.0,3.97,0.21,3.95,pace,4.065,,0.678
+9,Vaibhav Sooryavanshi,1.049,4.051,4.051,4.01,RR,Batter,1.1,0,0,retained,798.0,0.0,798.0,IPL only,306.0,,2.0,,,Opener,492.0,3.9,0.03,3.99,,4.051,,1.01
+10,Sanju Samson,1.033,3.99,3.99,3.8,CSK,WK-Batter,18.0,1,0,traded,1514.0,1039.0,1749.67561,IPL+T20I,803.0,,2.0,,,Opener,711.0,4.03,-0.07,4.02,,3.99,,0.674
+11,Rajat Patidar,0.987,3.81,3.81,3.64,RCB,Batter,11.0,1,0,retained,1158.0,0.0,1158.0,IPL only,607.0,,4.0,,,Middle,551.0,3.79,-0.05,3.88,,3.81,,0.653
+12,Virat Kohli,0.979,3.78,3.78,3.57,RCB,Batter,21.0,1,0,retained,2083.0,151.0,2117.25122,IPL+T20I,1165.0,,2.0,,,Opener,918.0,3.79,-0.07,3.88,,3.78,,0.692
+13,Varun Chakravarthy,0.969,3.74,3.74,2.5,KKR,Bowler,12.0,1,0,retained,1429.0,1697.0,1813.929268,IPL+T20I,2.0,776.0,11.0,Middle,spin bowler,Tail,651.0,4.0,-0.45,3.93,wrist-spin,3.74,,0.822
+14,Suryakumar Yadav,0.954,3.685,3.685,3.11,MI,Batter,16.35,1,0,retained,1465.0,1536.0,1813.409756,IPL+T20I,768.0,,4.0,,,Middle,697.0,3.82,-0.21,3.76,,3.685,,0.656
+15,Jos Buttler,0.914,3.53,3.53,3.78,GT,WK-Batter,15.75,1,1,retained,1635.0,1247.0,1917.856098,IPL+T20I,825.0,,3.0,,,No3,810.0,3.51,0.08,3.47,,3.53,,0.652
+16,Nicholas Pooran,0.897,3.465,3.465,2.55,LSG,WK-Batter,21.0,1,1,retained,1258.0,282.0,1321.965854,IPL+T20I,695.0,,4.0,,,Middle,563.0,3.59,-0.31,3.65,,3.465,,0.54
+17,Axar Patel,0.842,3.25,3.25,2.54,DC,Allrounder,16.5,1,0,retained,2124.0,1803.0,2532.973171,IPL+T20I,435.0,696.0,5.0,Middle+Powerplay,spin bowler,Middle,993.0,3.42,-0.26,3.34,finger-spin,3.25,,0.613
+18,Mohammed Siraj,0.808,3.12,3.12,3.5,GT,Bowler,12.25,1,0,retained,1825.0,201.0,1870.592683,IPL+T20I,15.0,930.0,11.0,Death+Powerplay,pace bowler,Tail,880.0,3.94,-0.13,4.01,pace,3.12,,0.768
+19,Prabhsimran Singh,0.785,3.03,3.03,3.46,PBKS,Batter,4.0,0,0,retained,1631.0,0.0,1631.0,IPL only,809.0,,2.0,,,Opener,822.0,2.91,0.17,2.98,,3.03,,0.6
+20,Ishan Kishan,0.782,3.018,3.018,3.78,SRH,WK-Batter,11.25,1,0,retained,1359.0,696.0,1516.873171,IPL+T20I,673.0,1.0,3.0,Death,spin bowler,No3,685.0,3.31,0.14,3.3,finger-spin,3.018,,0.576
+21,Priyansh Arya,0.777,3.0,3.0,3.15,PBKS,Batter,3.8,0,0,retained,1051.0,0.0,1051.0,IPL only,450.0,,1.0,,,Opener,601.0,3.22,-0.02,3.3,,3.0,,0.584
+22,KL Rahul,0.769,2.97,2.97,3.68,DC,WK-Batter,14.0,1,0,retained,1906.0,0.0,1906.0,IPL only,1010.0,,2.0,,,Opener,896.0,3.07,0.18,3.15,,2.97,,0.588
+23,Jason Holder,0.76,2.935,2.935,2.95,GT,Allrounder,7.0,1,1,sold,534.0,2243.0,1042.778049,IPL+T20I,44.0,134.0,6.0,Middle,pace bowler,Lower,356.0,3.02,-0.02,2.87,pace,2.935,,0.471
+24,Riyan Parag,0.75,2.897,2.897,2.46,RR,Allrounder,14.0,1,0,retained,1608.0,145.0,1640.890244,IPL+T20I,759.0,162.0,4.0,Middle,spin bowler,Middle,687.0,3.73,-0.38,3.81,finger-spin,2.897,,0.464
+25,Arshdeep Singh,0.746,2.879,2.879,3.48,MI,Bowler,18.0,1,0,retained,1779.0,1741.0,2173.909756,IPL+T20I,10.0,905.0,10.5,Death+Middle+Powerplay,pace bowler,Tail,864.0,3.68,-0.06,3.59,pace,2.879,,0.578
+26,Mitchell Marsh,0.739,2.855,2.855,3.21,LSG,Allrounder,3.4,1,1,retained,1602.0,1089.0,1849.017073,IPL+T20I,671.0,48.0,1.0,Death+Middle+Powerplay,pace bowler,Opener,883.0,2.82,0.12,2.77,pace,2.855,,0.55
+27,Naman Dhir,0.734,2.835,2.835,3.51,MI,Batter,5.25,0,0,retained,1037.0,0.0,1037.0,IPL only,419.0,52.0,4.0,Death+Middle,spin bowler,Middle,566.0,2.68,0.25,2.74,finger-spin,2.835,,0.424
+28,Josh Hazlewood,0.723,2.792,2.792,1.58,RCB,Bowler,12.5,1,1,retained,1100.0,603.0,1236.778049,IPL+T20I,2.0,453.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,645.0,1.74,-0.05,1.71,pace,2.792,,0.613
+29,Pat Cummins,0.686,2.65,2.65,2.36,SRH,Allrounder,18.0,1,1,retained,1589.0,195.0,1633.231707,IPL+T20I,170.0,786.0,8.0,Death+Middle+Powerplay,pace bowler,Lower,633.0,2.67,-0.09,2.72,pace,2.65,,0.519
+30,Krunal Pandya,0.684,2.64,2.64,2.91,RCB,Allrounder,5.75,1,0,retained,1921.0,0.0,1921.0,IPL only,285.0,678.0,7.0,Middle,spin bowler,Lower,958.0,2.55,0.11,2.62,finger-spin,2.64,,0.582
+31,Anshul Kamboj,0.653,2.52,2.52,3.07,CSK,Bowler,3.4,1,0,retained,1164.0,0.0,1164.0,IPL only,44.0,434.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,686.0,2.38,0.21,2.45,pace,2.52,,0.408
+32,Eshan Malinga,0.608,2.349,2.349,1.83,SRH,Bowler,1.2,1,1,retained,1109.0,325.0,1182.719512,IPL+T20I,9.0,414.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,686.0,1.69,0.04,1.71,pace,2.349,,0.446
+33,Tim David,0.603,2.33,2.33,2.27,RCB,Batter,3.0,1,1,retained,726.0,599.0,861.8707317,IPL+T20I,371.0,6.0,6.0,Middle,spin bowler,Lower,349.0,2.35,-0.02,2.33,,2.33,,0.366
+34,Will Jacks,0.598,2.31,2.31,0.05,MI,Allrounder,5.25,1,1,retained,912.0,1154.0,1173.760976,IPL+T20I,344.0,169.0,3.0,Middle+Powerplay,spin bowler,No3,399.0,0.98,-0.28,0.88,finger-spin,2.31,+1.61 override; recent 0.05,0.358
+35,Tilak Varma,0.592,2.285,2.285,1.73,MI,Batter,8.0,1,0,retained,1300.0,1491.0,1638.202439,IPL+T20I,700.0,4.0,5.0,Death,spin bowler,Middle,596.0,2.13,-0.12,2.02,finger-spin,2.285,,0.401
+36,Phil Salt,0.582,2.246,2.246,1.64,RCB,WK-Batter,11.5,1,1,retained,1057.0,0.0,1057.0,IPL (war_final),588.0,0.0,1.0,,,Opener,469.0,2.25,0.0,2.25,,2.246,,0.39
+37,Josh Inglis,0.572,2.21,2.21,1.56,LSG,WK-Batter,8.6,1,1,sold,456.0,615.0,595.5,IPL+T20I,209.0,,3.0,,,No3,247.0,1.77,-0.06,1.76,,2.21,,0.351
+38,Ravindra Jadeja,0.565,2.18,2.18,3.33,RR,Allrounder,14.0,1,0,traded,2266.0,106.0,2290.043902,IPL+T20I,551.0,668.0,5.0,Middle,spin bowler,Middle,1047.0,2.85,0.14,2.92,finger-spin,2.18,,0.442
+39,Finn Allen,0.559,2.16,2.16,1.2,KKR,WK-Batter,2.0,1,1,sold,306.0,873.0,504.0219512,IPL+T20I,102.0,,2.0,,,Opener,204.0,1.49,-0.09,1.41,,2.16,+0.76 override; 204 recent balls,0.551
+40,Prince Yadav,0.55,2.122,2.122,2.07,LSG,Bowler,0.3,0,0,retained,1035.0,0.0,1035.0,IPL only,11.0,383.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,641.0,1.86,0.06,1.91,pace,2.122,,0.408
+41,Shashank Singh,0.549,2.12,2.12,1.93,PBKS,Allrounder,5.5,0,0,retained,911.0,0.0,911.0,IPL only,483.0,48.0,6.0,Death+Middle,mixture/unknown,Lower,380.0,2.12,-0.06,2.18,pace,2.12,,0.271
+42,Sam Curran,0.539,2.08,2.08,-0.16,LSG,Allrounder,2.4,1,1,traded,778.0,1566.0,1133.214634,IPL+T20I,303.0,319.0,4.0,Death+Middle+Powerplay,pace bowler,Middle,156.0,0.12,-0.08,-0.02,pace,2.08,"+2.04 override; model 0.04, recent -0.16 on 156 balls",0.25
+43,Yashasvi Jaiswal,0.539,2.08,2.08,2.25,RR,Batter,18.0,1,0,retained,1567.0,170.0,1605.560976,IPL+T20I,823.0,,1.0,,,Opener,744.0,1.86,0.12,1.88,wrist-spin,2.08,,0.468
+44,Kagiso Rabada,0.528,2.04,2.04,2.11,GT,Bowler,10.75,1,1,retained,1368.0,1072.0,1611.160976,IPL+T20I,52.0,612.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,704.0,2.06,0.01,2.01,pace,2.04,,0.425
+45,Rashid Khan,0.497,1.92,1.92,1.59,GT,Allrounder,18.0,1,1,retained,1889.0,1512.0,2231.965854,IPL+T20I,128.0,843.0,8.0,Death+Middle,spin bowler,Lower,918.0,2.05,-0.14,1.93,wrist-spin,1.92,,0.44
+46,Devdutt Padikkal,0.497,1.92,1.92,1.83,RCB,Batter,2.0,1,0,retained,939.0,0.0,939.0,IPL only,403.0,,3.0,,,No3,536.0,0.99,0.25,1.01,,1.92,,0.349
+47,Noor Ahmad,0.484,1.87,1.87,2.05,CSK,Bowler,10.0,1,1,retained,1635.0,732.0,1801.039024,IPL+T20I,44.0,753.0,10.0,Middle,spin bowler,Tail,838.0,1.84,0.06,1.84,wrist-spin,1.87,,0.515
+48,Ryan Rickelton,0.475,1.835,1.835,1.85,MI,WK-Batter,1.0,1,1,retained,1123.0,1000.0,1349.829268,IPL+T20I,460.0,,1.0,,,Opener,663.0,1.87,-0.01,1.81,,1.835,,0.465
+49,Ayush Mhatre,0.474,1.83,1.83,1.92,CSK,Allrounder,0.3,0,0,retained,593.0,0.0,593.0,IPL only,240.0,,3.0,,,No3,353.0,1.79,0.04,1.83,,1.83,,0.383
+50,Ashutosh Sharma,0.474,1.83,1.83,1.62,DC,Allrounder,3.8,0,0,retained,601.0,0.0,601.0,IPL only,318.0,,7.0,,,Lower,283.0,1.84,-0.07,1.89,,1.83,,0.308
+51,Lungi Ngidi,0.474,1.832,1.832,1.25,DC,Bowler,2.0,1,1,sold,727.0,1177.0,993.9780488,IPL+T20I,9.0,250.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,468.0,1.49,-0.07,1.4,pace,1.832,,0.327
+52,Tristan Stubbs,0.471,1.82,1.82,1.6,DC,Batter,10.0,1,1,retained,1259.0,914.0,1466.321951,IPL+T20I,606.0,24.0,6.0,Middle,spin bowler,Lower,629.0,1.88,-0.08,1.84,finger-spin,1.82,,0.236
+53,Rohit Sharma,0.462,1.785,1.785,1.21,MI,Batter,16.3,1,0,retained,1249.0,236.0,1302.531707,IPL+T20I,695.0,,2.0,,,Opener,554.0,1.18,0.01,1.18,finger-spin,1.785,+0.6 override; recent 1.21 agrees with model,0.31
+54,Angkrish Raghuvanshi,0.461,1.78,1.78,2.28,KKR,Batter,3.0,0,0,retained,1129.0,0.0,1129.0,IPL only,518.0,,3.0,,,No3,611.0,1.66,0.19,1.71,,1.78,,0.208
+55,Khaleel Ahmed,0.456,1.76,1.76,1.58,SRH,Bowler,4.8,1,0,retained,1174.0,86.0,1193.507317,IPL only,2.0,685.0,11.0,Death+Powerplay,pace bowler,Tail,487.0,1.84,-0.08,1.87,pace,1.76,,0.396
+56,Mohammed Shami,0.447,1.725,1.725,2.18,RR,Bowler,8.0,1,0,traded,1222.0,84.0,1241.053659,IPL only,32.0,439.0,9.0,Middle+Powerplay,pace bowler,Tail,751.0,1.62,0.17,1.66,pace,1.725,,0.374
+57,Shivam Dube,0.435,1.68,1.68,1.16,CSK,Allrounder,12.0,1,0,retained,1210.0,1693.0,1594.021951,IPL+T20I,628.0,36.0,5.0,Middle,pace bowler,Middle,546.0,1.72,-0.17,1.59,pace,1.68,,0.28
+58,Cooper Connolly,0.425,1.64,1.64,2.13,PBKS,Allrounder,3.0,1,1,sold,741.0,452.0,843.5268293,IPL+T20I,247.0,,3.0,,,No3,494.0,1.54,0.18,1.56,,1.64,,0.225
+59,Cameron Green,0.41,1.585,1.585,1.52,KKR,Batter,25.2,1,1,sold,1082.0,883.0,1282.290244,IPL+T20I,336.0,284.0,4.0,Death+Middle,pace bowler,Middle,462.0,1.62,-0.03,1.58,pace,1.585,,0.27
+60,Jamie Overton,0.391,1.51,1.51,1.96,CSK,Allrounder,1.5,1,1,retained,848.0,983.0,1070.973171,IPL+T20I,93.0,204.0,8.0,Death+Middle,pace bowler,Lower,551.0,1.46,0.15,1.41,pace,1.51,,0.212
+61,Donovan Ferreira,0.387,1.495,1.495,1.76,RR,Allrounder,1.0,1,1,traded,446.0,420.0,541.2682927,IPL+T20I,145.0,12.0,7.0,Middle,spin bowler,Lower,289.0,1.45,0.09,1.45,,1.495,,0.268
+62,Travis Head,0.373,1.44,1.44,0.57,SRH,Batter,14.0,1,1,retained,1399.0,732.0,1565.039024,IPL+T20I,737.0,10.0,2.0,Middle,spin bowler,Opener,652.0,1.61,-0.31,1.58,finger-spin,1.44,,0.37
+63,Rinku Singh,0.37,1.43,1.43,1.72,KKR,Batter,13.0,1,0,retained,870.0,525.0,989.0853659,IPL+T20I,410.0,,6.0,,,Lower,460.0,1.46,0.08,1.46,,1.43,,0.282
+64,Sherfane Rutherford,0.342,1.32,1.32,1.49,MI,Allrounder,2.6,1,1,traded,532.0,862.0,727.5268293,IPL+T20I,239.0,,4.0,,,Middle,293.0,1.51,-0.01,1.46,pace,1.32,,0.235
+65,Hardik Pandya,0.337,1.3,1.3,1.28,PBKS,Allrounder,18.0,1,0,retained,1766.0,2564.0,2347.590244,IPL+T20I,395.0,555.0,5.0,Death+Middle+Powerplay,pace bowler,Middle,816.0,1.2,0.02,0.98,pace,1.3,,0.218
+66,Mohsin Khan,0.335,1.295,1.295,1.41,LSG,Bowler,4.0,0,0,retained,601.0,0.0,601.0,IPL only,5.0,348.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,248.0,1.26,0.04,1.29,pace,1.295,,0.354
+67,Washington Sundar,0.331,1.28,1.28,2.33,GT,Allrounder,3.2,1,0,retained,1032.0,621.0,1172.860976,IPL+T20I,275.0,138.0,4.0,Middle,spin bowler,Middle,619.0,1.55,0.23,1.53,finger-spin,1.28,,0.198
+68,Dhruv Jurel,0.326,1.26,1.26,1.45,RR,WK-Batter,14.0,1,0,retained,1173.0,32.0,1180.258537,IPL only,556.0,,5.0,,,Middle,617.0,1.0,0.14,1.02,,1.26,,0.263
+69,Mukesh Kumar,0.325,1.255,1.255,1.33,DC,Bowler,8.0,1,0,retained,1234.0,128.0,1263.034146,IPL+T20I,9.0,632.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,593.0,1.23,0.03,1.25,pace,1.255,,0.181
+70,Nitish Kumar Reddy,0.317,1.225,1.225,1.68,SRH,Allrounder,6.0,1,0,retained,1537.0,104.0,1560.590244,IPL+T20I,502.0,266.0,4.0,Middle+Powerplay,pace bowler,Middle,769.0,1.37,0.09,1.39,pace,1.225,,0.244
+71,Sameer Rizvi,0.317,1.225,1.225,2.03,DC,Batter,0.95,0,0,retained,714.0,0.0,714.0,IPL only,293.0,,4.0,,,Middle,421.0,1.51,0.16,1.55,,1.225,,0.203
+72,Nehal Wadhera,0.315,1.215,1.215,1.27,PBKS,Batter,4.2,0,0,retained,783.0,0.0,783.0,IPL only,394.0,17.0,5.0,Death+Middle,spin bowler,Middle,372.0,1.19,0.02,1.22,wrist-spin,1.215,,0.192
+73,Kuldeep Yadav,0.307,1.185,1.185,0.6,LSG,Bowler,13.5,1,0,retained,1627.0,760.0,1799.390244,IPL+T20I,78.0,776.0,10.0,Death+Middle,spin bowler,Tail,773.0,1.31,-0.21,1.27,wrist-spin,1.185,,0.412
+74,Ayush Badoni,0.3,1.16,1.16,1.52,LSG,Batter,4.0,0,0,retained,1031.0,0.0,1031.0,IPL only,515.0,28.0,5.0,Death+Middle,spin bowler,Middle,488.0,1.23,0.09,1.26,finger-spin,1.16,,0.253
+75,Urvil Patel,0.294,1.135,1.135,0.73,CSK,WK-Batter,0.3,0,0,retained,205.0,0.0,205.0,IPL only,79.0,,3.0,,,No3,126.0,1.19,-0.14,1.22,,1.135,,0.185
+76,Dewald Brevis,0.291,1.125,1.125,0.93,CSK,Batter,2.2,1,1,retained,504.0,997.0,730.1487805,IPL+T20I,249.0,,5.0,,,Middle,255.0,1.21,-0.08,1.12,wrist-spin,1.125,,0.272
+77,Sakib Hussain,0.29,1.12,1.12,1.22,SRH,Bowler,0.3,0,0,sold,543.0,0.0,543.0,IPL only,,181.0,,Death+Middle+Powerplay,pace bowler,,362.0,1.27,-0.02,1.3,,1.12,,0.157
+78,Akeal Hosein,0.276,1.065,1.065,1.15,CSK,Bowler,2.0,1,1,sold,402.0,1960.0,846.5853659,IPL+T20I,2.0,132.0,8.0,Middle+Powerplay,spin bowler,Lower,268.0,1.15,0.0,0.98,finger-spin,1.065,,0.192
+79,Nathan Ellis,0.275,1.06,1.06,0.03,SRH,Bowler,2.0,1,1,retained,72.0,954.0,288.395122,T20I only,,48.0,,Death+Powerplay,pace bowler,,24.0,0.36,-0.1,0.26,pace,1.06,,0.212
+80,Rishabh Pant,0.274,1.058,1.058,1.43,DC,WK-Batter,15.0,1,0,retained,1234.0,169.0,1272.334146,IPL+T20I,670.0,,4.0,,,Middle,564.0,1.15,0.08,1.16,,1.058,,0.204
+81,Brijesh Sharma,0.269,1.04,1.04,1.3,RR,Bowler,0.3,0,0,sold,498.0,0.0,498.0,IPL only,4.0,162.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,332.0,0.98,0.1,1.0,,1.04,,0.192
+82,Mitchell Santner,0.267,1.03,1.03,1.42,MI,Allrounder,2.0,1,1,retained,920.0,2099.0,1396.114634,IPL+T20I,69.0,375.0,8.0,Middle+Powerplay,spin bowler,Lower,476.0,1.7,-0.08,1.54,finger-spin,1.03,,0.268
+83,Vaibhav Arora,0.264,1.02,1.02,1.02,KKR,Bowler,1.8,0,0,retained,1334.0,0.0,1334.0,IPL only,12.0,645.0,10.0,Death+Powerplay,pace bowler,Tail,677.0,1.29,-0.08,1.33,pace,1.02,,0.227
+84,Deepak Chahar,0.264,1.021,1.021,1.22,MI,Bowler,9.25,1,0,retained,945.0,0.0,945.0,IPL only,32.0,464.0,9.0,Powerplay,pace bowler,Tail,449.0,1.49,-0.08,1.52,pace,1.021,,0.264
+85,Marcus Stoinis,0.264,1.02,1.02,1.01,PBKS,Allrounder,11.0,1,1,retained,1117.0,1139.0,1375.358537,IPL+T20I,444.0,217.0,4.0,Middle+Powerplay,pace bowler,Middle,456.0,1.07,-0.02,0.99,pace,1.02,,0.204
+86,Harpreet Brar,0.263,1.015,1.015,0.98,PBKS,Bowler,1.5,0,0,retained,646.0,0.0,646.0,IPL only,67.0,385.0,9.0,Middle,spin bowler,Tail,194.0,1.01,-0.01,1.03,finger-spin,1.015,,0.227
+87,Corbin Bosch,0.258,0.995,0.995,0.46,MI,Allrounder,0.75,1,1,retained,343.0,1315.0,641.2804878,IPL+T20I,41.0,98.0,8.0,Death+Middle,pace bowler,Lower,204.0,0.7,-0.07,0.58,pace,0.995,+0.37 override; recent 0.46,0.096
+88,Mayank Yadav,0.254,0.98,0.98,-1.34,LSG,Bowler,11.0,0,0,retained,329.0,75.0,346.0121951,IPL only,5.0,170.0,9.0,Middle+Powerplay,pace bowler,Tail,154.0,-1.08,-0.08,-1.12,pace,0.98,,0.185
+89,AM Ghazanfar,0.251,0.968,0.968,0.85,MI,Bowler,4.8,1,1,retained,573.0,136.0,603.8487805,IPL+T20I,,191.0,,Death+Middle+Powerplay,spin bowler,,382.0,0.43,0.13,0.43,,0.968,,0.185
+90,Aiden Markram,0.245,0.945,0.945,1.4,LSG,Batter,2.0,1,1,retained,1529.0,1502.0,1869.697561,IPL+T20I,643.0,115.0,2.0,Middle,spin bowler,Opener,771.0,0.93,0.14,0.82,finger-spin,0.945,,0.222
+91,Prasidh Krishna,0.243,0.94,0.94,0.69,GT,Bowler,9.5,1,0,retained,1230.0,0.0,1230.0,IPL only,,528.0,,Death+Middle+Powerplay,pace bowler,,702.0,0.82,-0.04,0.84,pace,0.94,,0.383
+92,Anukul Roy,0.233,0.9,0.9,1.11,KKR,Allrounder,0.4,0,0,retained,531.0,0.0,531.0,IPL only,31.0,179.0,8.0,Middle+Powerplay,spin bowler,Lower,321.0,0.85,0.08,0.87,finger-spin,0.9,,0.161
+93,Mustafizur Rahman,0.232,0.895,0.895,0.28,KKR,Bowler,9.2,1,1,sold,344.0,1296.0,637.9707317,IPL+T20I,1.0,276.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,67.0,1.07,-0.24,0.96,pace,0.895,,0.271
+94,Liam Livingstone,0.23,0.89,0.89,-0.17,CSK,Allrounder,6.0,1,1,sold,501.0,515.0,617.8170732,IPL+T20I,187.0,126.0,5.0,Middle,spin bowler,Middle,188.0,0.04,-0.06,0.0,finger-spin,0.89,,0.169
+95,Jitesh Sharma,0.229,0.885,0.885,0.78,RCB,WK-Batter,11.0,1,0,retained,651.0,100.0,673.6829268,IPL+T20I,361.0,,6.0,,,Lower,290.0,0.67,0.03,0.67,,0.885,,0.125
+96,Trent Boult,0.223,0.862,0.862,0.05,MI,Bowler,12.5,1,1,retained,1315.0,106.0,1339.043902,IPL+T20I,23.0,752.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,540.0,1.95,-0.57,1.99,pace,0.862,,0.223
+97,Aniket Verma,0.221,0.855,0.855,1.03,SRH,Batter,0.3,0,0,retained,446.0,0.0,446.0,IPL only,196.0,,5.0,,,Middle,250.0,0.81,0.07,0.83,,0.855,,0.031
+98,Jonny Bairstow,0.218,0.84,0.84,0.38,,WK-Batter,1.0,1,1,unsold,287.0,116.0,313.3121951,IPL+T20I,241.0,,2.0,,,Opener,46.0,0.74,-0.11,0.74,,0.84,,0.162
+99,Yuzvendra Chahal,0.218,0.84,0.84,0.9,PBKS,Bowler,18.0,1,0,retained,1438.0,0.0,1438.0,IPL only,,802.0,,Death+Middle,spin bowler,,636.0,0.53,0.11,0.54,wrist-spin,0.84,,0.229
+100,Pathum Nissanka,0.216,0.835,0.835,0.71,DC,Batter,4.0,1,1,sold,525.0,1837.0,941.6853659,IPL+T20I,175.0,,1.0,,,Opener,350.0,0.96,-0.08,0.79,,0.835,,0.178
+101,David Miller,0.214,0.825,0.825,0.92,DC,Batter,2.0,1,1,sold,715.0,667.0,866.295122,IPL+T20I,371.0,,5.0,,,Middle,344.0,0.84,0.02,0.79,,0.825,,0.145
+102,Marco Jansen,0.202,0.78,0.78,0.79,PBKS,Allrounder,7.0,1,1,retained,1593.0,1286.0,1884.702439,IPL+T20I,114.0,583.0,8.0,Death+Middle+Powerplay,pace bowler,Lower,896.0,0.6,0.06,0.49,pace,0.78,,0.318
+103,Sai Kishore,0.202,0.78,0.78,-0.54,GT,Bowler,2.0,0,0,retained,644.0,0.0,644.0,IPL (war_final),16.0,351.0,10.0,Death+Middle,spin bowler,Lower,277.0,-0.62,0.0,-0.62,finger-spin,0.78,override turned a clear negative into ~0 with no recent evidence,0.171
+104,Sarfaraz Khan,0.199,0.77,0.77,1.13,CSK,Batter,0.75,1,0,sold,285.0,0.0,285.0,IPL only,95.0,,5.0,,,Middle,190.0,0.9,0.07,0.93,wrist-spin,0.77,,0.13
+105,Kartik Tyagi,0.197,0.76,0.76,0.99,KKR,Bowler,0.3,0,0,sold,690.0,0.0,690.0,IPL only,9.0,237.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,444.0,0.71,0.08,0.73,pace,0.76,,0.233
+106,Suryansh Shedge,0.197,0.76,0.76,0.1,PBKS,Allrounder,0.3,0,0,retained,228.0,0.0,228.0,IPL only,67.0,19.0,6.0,Death+Middle,pace bowler,Lower,142.0,0.0,0.03,0.0,pace,0.76,+0.73 on 142 recent balls,0.126
+107,Ruturaj Gaikwad,0.197,0.76,0.76,0.09,CSK,Batter,18.0,1,0,retained,1283.0,84.0,1302.053659,IPL only,730.0,,2.0,,,Opener,553.0,0.37,-0.08,0.37,,0.76,+0.47 override; recent 0.09,0.174
+108,Lhuan-dre Pretorius,0.194,0.751,0.751,-0.04,RR,WK-Batter,0.3,1,1,retained,6.0,342.0,83.57560976,T20I only,2.0,,4.0,,,Middle,4.0,0.01,-0.02,-0.01,,0.751,+0.76 on ~84 equivalent balls,0.166
+109,Nuwan Thushara,0.19,0.735,0.735,0.12,RCB,Bowler,1.6,1,1,retained,208.0,812.0,392.1853659,IPL+T20I,,183.0,,Death+Powerplay,pace bowler,,25.0,0.88,-0.23,0.82,pace,0.735,,0.19
+110,Rovman Powell,0.189,0.73,0.73,0.73,KKR,Batter,1.5,1,1,retained,348.0,1213.0,623.1439024,IPL+T20I,163.0,,6.0,,,Lower,185.0,0.79,-0.02,0.69,pace,0.73,,0.121
+111,Maheesh Theekshana,0.188,0.725,0.725,0.28,,Bowler,2.0,1,1,unsold,682.0,1951.0,1124.543902,IPL+T20I,27.0,374.0,9.0,Middle+Powerplay,spin bowler,Tail,281.0,0.89,-0.18,0.74,finger-spin,0.725,,0.188
+112,Digvesh Rathi,0.181,0.7,0.7,-0.79,LSG,Bowler,0.3,0,0,retained,1225.0,0.0,1225.0,IPL (war_final),8.0,506.0,10.5,Death+Middle+Powerplay,spin bowler,Lower,711.0,-0.79,0.0,-0.79,wrist-spin,0.7,,0.245
+113,Ajinkya Rahane,0.177,0.685,0.685,1.29,KKR,Batter,1.5,1,0,retained,1219.0,0.0,1219.0,IPL only,625.0,,3.0,,,No3,594.0,0.57,0.22,0.58,,0.685,,0.227
+114,Azmatullah Omarzai,0.177,0.685,0.685,0.4,PBKS,Allrounder,2.4,1,1,retained,566.0,1544.0,916.2243902,IPL+T20I,74.0,289.0,5.0,Death+Middle+Powerplay,pace bowler,Middle,203.0,0.81,-0.12,0.68,pace,0.685,,0.133
+115,Sandeep Sharma,0.175,0.675,0.675,-0.03,RR,Bowler,4.0,0,0,retained,978.0,0.0,978.0,IPL only,5.0,548.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,425.0,0.79,-0.25,0.81,pace,0.675,,0.214
+116,Shimron Hetmyer,0.159,0.615,0.615,0.58,RR,Batter,11.0,1,1,retained,604.0,983.0,826.9731707,IPL+T20I,302.0,,6.0,,,Lower,302.0,0.68,-0.03,0.58,,0.615,,0.159
+117,Tushar Deshpande,0.159,0.615,0.615,0.37,RR,Bowler,6.5,1,0,retained,1093.0,36.0,1101.165854,IPL only,23.0,602.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,468.0,0.65,-0.08,0.66,pace,0.615,,0.097
+118,Harshit Rana,0.158,0.61,0.61,0.51,KKR,Bowler,4.0,1,0,retained,891.0,525.0,1010.085366,IPL+T20I,53.0,519.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,319.0,0.55,-0.01,0.52,pace,0.61,,0.212
+119,Mitchell Starc,0.158,0.611,0.611,0.24,DC,Bowler,11.75,1,1,retained,1020.0,151.0,1054.25122,IPL+T20I,23.0,572.0,9.0,Death+Powerplay,pace bowler,Tail,425.0,0.34,-0.03,0.33,pace,0.611,,0.16
+120,Jacob Duffy,0.155,0.6,0.6,0.33,RCB,Bowler,2.0,1,1,sold,219.0,1567.0,574.4414634,IPL+T20I,,73.0,,Death+Middle+Powerplay,pace bowler,,146.0,0.58,-0.08,0.41,,0.6,,0.155
+121,Mukul Choudhary,0.154,0.595,0.595,0.93,LSG,WK-Batter,2.6,0,0,sold,321.0,0.0,321.0,IPL only,107.0,,7.0,,,Lower,214.0,0.53,0.12,0.54,,0.595,,0.082
+122,Abdul Samad,0.151,0.585,0.585,0.93,LSG,Batter,4.2,0,0,retained,496.0,260.0,554.9756098,IPL+T20I,266.0,3.0,7.0,Death,spin bowler,Lower,227.0,1.0,-0.02,0.99,wrist-spin,0.585,,0.096
+123,Vijaykumar Vyshak,0.151,0.585,0.585,-0.28,PBKS,Bowler,1.8,0,0,retained,815.0,0.0,815.0,IPL only,7.0,359.0,9.0,Death+Middle,pace bowler,Tail,449.0,-0.4,0.04,-0.41,pace,0.585,override flipped negative to +0.585,0.127
+124,Romario Shepherd,0.148,0.572,0.572,-0.36,RCB,Allrounder,1.5,1,1,retained,870.0,1951.0,1312.543902,IPL+T20I,111.0,277.0,7.0,Death+Middle,pace bowler,Lower,482.0,-0.42,0.02,-0.61,pace,0.572,override flipped negative to +0.57,0.022
+125,Rasikh Salam,0.146,0.565,0.565,-0.32,RCB,Bowler,6.0,0,0,retained,687.0,0.0,687.0,IPL (war_final),32.0,327.0,9.0,Death+Middle+Powerplay,pace bowler,Lower,328.0,-0.61,0.0,-0.61,pace,0.565,sign flipped (+0.565 vs model -0.61); likely typo,0.184
+126,Jaydev Unadkat,0.144,0.555,0.555,0.54,SRH,Bowler,1.0,1,0,retained,739.0,0.0,739.0,IPL only,29.0,407.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,303.0,0.55,0.0,0.56,pace,0.555,,0.144
+127,Vipraj Nigam,0.137,0.53,0.53,0.55,DC,Bowler,0.5,0,0,retained,829.0,0.0,829.0,IPL only,89.0,293.0,7.0,Middle+Powerplay,spin bowler,Lower,447.0,0.52,0.01,0.53,wrist-spin,0.53,,0.1
+128,M Shahrukh Khan,0.135,0.52,0.52,0.23,GT,Allrounder,4.0,0,0,retained,398.0,0.0,398.0,IPL (war_final),208.0,18.0,7.0,,spin bowler,Lower,172.0,0.52,0.0,0.52,finger-spin,0.52,,0.1
+129,Jamie Smith,0.126,0.485,0.485,0.0,,WK-Batter,2.0,1,1,unsold,0.0,134.0,30.39512195,T20I only,,,,,,,,0.04,-0.01,0.03,,0.485,+0.45 with no IPL data,0.191
+130,Kartik Sharma,0.119,0.46,0.46,0.12,CSK,WK-Batter,14.2,0,0,sold,420.0,0.0,420.0,IPL only,140.0,,4.0,,,Middle,280.0,-0.04,0.05,-0.04,,0.46,override looks price-driven (sold 14.2 cr); value must not use price,0.086
+131,Daryl Mitchell,0.115,0.445,0.445,0.0,,Allrounder,2.0,1,1,unsold,259.0,989.0,483.3341463,IPL+T20I,223.0,36.0,3.0,Middle,pace bowler,No3,,0.57,-0.17,0.49,pace,0.445,,0.074
+132,Shubham Dubey,0.113,0.435,0.435,0.49,RR,Batter,0.8,0,0,retained,280.0,0.0,280.0,IPL only,128.0,,7.0,,,Lower,152.0,0.42,0.02,0.43,,0.435,,0.073
+133,Suyash Sharma,0.113,0.435,0.435,0.9,RCB,Bowler,2.6,0,0,retained,1233.0,0.0,1233.0,IPL only,,527.0,,Middle,spin bowler,,706.0,0.35,0.17,0.35,wrist-spin,0.435,,0.186
+134,Venkatesh Iyer,0.102,0.395,0.395,0.41,RCB,Allrounder,7.0,1,0,sold,533.0,0.0,533.0,IPL only,365.0,6.0,4.0,Middle,pace bowler,Middle,162.0,0.39,0.01,0.39,pace,0.395,,0.167
+135,Kamindu Mendis,0.101,0.39,0.39,0.24,SRH,Allrounder,0.75,1,1,retained,222.0,954.0,438.395122,IPL+T20I,69.0,42.0,5.0,Middle,spin bowler,Middle,111.0,0.46,-0.07,0.39,finger-spin,0.39,,0.001
+136,Matheesha Pathirana,0.1,0.385,0.385,-0.28,KKR,Bowler,18.0,1,1,sold,636.0,863.0,831.7536585,IPL+T20I,,384.0,,Death+Middle,pace bowler,,252.0,0.54,-0.25,0.48,pace,0.385,,0.18
+137,Rahul Tewatia,0.096,0.37,0.37,0.45,GT,Allrounder,4.0,0,0,retained,457.0,0.0,457.0,IPL only,258.0,,6.0,,,Lower,199.0,0.35,0.03,0.36,wrist-spin,0.37,,0.04
+138,Abishek Porel,0.092,0.355,0.355,0.12,DC,WK-Batter,4.0,0,0,retained,732.0,0.0,732.0,IPL only,449.0,,3.0,,,No3,283.0,0.39,-0.08,0.4,,0.355,,0.081
+139,Devon Conway,0.083,0.32,0.32,0.35,,Batter,2.0,1,1,unsold,238.0,620.0,378.6341463,IPL+T20I,119.0,,2.0,,,Opener,119.0,0.34,0.0,0.3,,0.32,,0.049
+140,Yash Raj Punja,0.079,0.305,0.305,0.3,RR,Bowler,0.3,0,0,sold,216.0,0.0,216.0,IPL only,,72.0,,Middle,spin bowler,,144.0,0.3,0.0,0.31,,0.305,,0.082
+141,Manish Pandey,0.076,0.295,0.295,0.33,KKR,Batter,0.75,1,0,retained,161.0,0.0,161.0,IPL only,96.0,,7.0,,,Lower,65.0,0.28,0.02,0.29,,0.295,,0.039
+142,Ashwani Kumar,0.076,0.295,0.295,0.67,MI,Batter,0.3,0,0,retained,448.0,0.0,448.0,IPL only,6.0,185.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,257.0,0.22,0.14,0.23,pace,0.295,,0.076
+143,Yash Dayal,0.073,0.28,0.28,0.06,RCB,Bowler,5.0,0,0,retained,916.0,0.0,916.0,IPL only,8.0,602.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,306.0,0.31,-0.07,0.32,pace,0.28,,0.208
+144,Swapnil Singh,0.071,0.275,0.275,0.0,RCB,Bowler,0.5,0,0,retained,112.0,0.0,112.0,IPL only,21.0,91.0,8.0,Middle+Powerplay,spin bowler,Lower,,0.32,-0.1,0.33,finger-spin,0.275,,0.031
+145,Nitish Rana,0.066,0.255,0.255,0.67,DC,Batter,4.2,1,0,traded,825.0,0.0,825.0,IPL only,307.0,36.0,3.0,Middle+Powerplay,mixture/unknown,No3,482.0,0.18,0.15,0.18,finger-spin,0.255,,0.116
+146,Nishant Sindhu,0.065,0.25,0.25,0.27,GT,Allrounder,0.3,0,0,retained,75.0,0.0,75.0,thin,25.0,,4.0,,,Middle,50.0,0.24,0.01,0.25,,0.25,,-0.033
+147,Jake Fraser-McGurk,0.062,0.24,0.24,-0.64,,Batter,2.0,1,1,unsold,245.0,93.0,266.095122,IPL only,193.0,,2.0,,,Opener,52.0,0.39,-0.31,0.4,,0.24,,0.051
+148,Raghu Sharma,0.06,0.23,0.23,0.31,MI,Bowler,0.3,0,0,retained,144.0,0.0,144.0,IPL only,,48.0,,Middle,spin bowler,,96.0,0.21,0.03,0.22,,0.23,,0.065
+149,Shivang Kumar,0.057,0.22,0.22,-0.43,SRH,Allrounder,0.3,0,0,sold,642.0,0.0,642.0,IPL only,22.0,192.0,9.0,Middle,spin bowler,Tail,428.0,-0.32,-0.03,-0.33,,0.22,override flipped negative to +0.22,0.028
+150,Salil Arora,0.056,0.215,0.215,0.36,SRH,WK-Batter,1.5,0,0,sold,216.0,0.0,216.0,IPL only,72.0,,6.0,,,Lower,144.0,0.17,0.06,0.17,,0.215,,0.084
+151,Praful Hinge,0.054,0.21,0.21,0.83,SRH,Bowler,0.3,0,0,sold,375.0,0.0,375.0,IPL only,9.0,116.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,250.0,0.1,0.22,0.1,,0.21,,0.085
+152,Rahmanullah Gurbaz,0.054,0.21,0.21,-0.02,,WK-Batter,1.5,1,1,unsold,152.0,1243.0,433.9487805,IPL+T20I,99.0,,1.0,,,Opener,53.0,0.31,-0.1,0.21,,0.21,,0.038
+153,Harshal Patel,0.054,0.21,0.21,0.05,GT,Bowler,4.0,1,0,retained,1102.0,0.0,1102.0,IPL only,54.0,621.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,427.0,-0.38,0.13,-0.39,pace,0.21,,0.151
+154,Xavier Bartlett,0.052,0.2,0.2,-0.02,PBKS,Bowler,0.8,1,1,retained,705.0,928.0,915.497561,IPL+T20I,21.0,239.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,445.0,0.09,-0.03,0.0,pace,0.2,,0.052
+155,Vijay Shankar,0.049,0.19,0.19,0.25,,Allrounder,0.3,0,0,unsold,254.0,0.0,254.0,IPL only,163.0,,4.0,,,Middle,91.0,0.18,0.02,0.18,pace,0.19,,0.044
+156,Karn Sharma,0.048,0.186,0.186,0.36,,Bowler,0.5,0,0,unsold,341.0,0.0,341.0,IPL only,16.0,234.0,9.0,Middle,spin bowler,Tail,91.0,0.12,0.07,0.12,wrist-spin,0.186,,0.018
+157,Mukesh Choudhary,0.048,0.185,0.185,0.43,CSK,Bowler,0.3,0,0,retained,385.0,0.0,385.0,IPL only,,145.0,,Death+Powerplay,pace bowler,,240.0,0.14,0.09,0.14,pace,0.185,,0.16
+158,T Natarajan,0.047,0.18,0.18,-0.67,SRH,Bowler,5.0,1,0,retained,937.0,0.0,937.0,IPL only,2.0,524.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,411.0,-0.1,-0.17,-0.1,pace,0.18,override flipped negative to +0.18; recent -0.67,0.127
+159,Harsh Dubey,0.047,0.18,0.18,-0.3,SRH,Allrounder,0.3,0,0,retained,543.0,0.0,543.0,IPL only,9.0,192.0,8.0,Death+Middle+Powerplay,spin bowler,Lower,342.0,-0.34,0.01,-0.35,finger-spin,0.18,override flipped negative to +0.18,0.049
+160,Taskin Ahmed,0.045,0.175,0.175,0.0,,Bowler,0.75,1,1,unsold,0.0,1094.0,248.1512195,T20I only,,,,,,,,0.26,-0.08,0.17,,0.175,,0.062
+161,Manimaran Siddharth,0.044,0.17,0.17,0.1,RR,Bowler,0.75,0,0,retained,411.0,0.0,411.0,IPL only,,189.0,,Middle+Powerplay,spin bowler,,222.0,0.18,-0.02,0.18,finger-spin,0.17,,0.108
+162,Sediqullah Atal,0.044,0.17,0.17,0.06,,Batter,0.75,1,1,unsold,32.0,864.0,227.9804878,T20I only,16.0,,4.0,,,Middle,16.0,0.23,-0.05,0.16,,0.17,,-0.081
+163,Karun Nair,0.044,0.17,0.17,0.09,DC,Batter,0.5,1,0,retained,284.0,0.0,284.0,IPL only,133.0,,2.0,,,Opener,151.0,0.18,-0.03,0.19,,0.17,,0.004
+164,Jordan Cox,0.041,0.16,0.16,0.0,RCB,WK-Batter,0.75,1,1,sold,0.0,120.0,27.2195122,T20I only,,,,,,,,0.03,-0.01,0.02,,0.16,,0.084
+165,Ishant Sharma,0.04,0.155,0.155,-0.14,GT,Bowler,0.75,0,0,retained,390.0,0.0,390.0,IPL only,7.0,273.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,110.0,0.2,-0.1,0.21,pace,0.155,,0.066
+166,Himmat Singh,0.038,0.145,0.145,0.3,LSG,Batter,0.3,0,0,retained,207.0,0.0,207.0,IPL only,69.0,,7.0,,,Lower,138.0,0.11,0.06,0.12,,0.145,,0.003
+167,Nandre Burger,0.036,0.14,0.14,-0.25,RR,Bowler,3.5,1,1,retained,705.0,325.0,778.7195122,IPL+T20I,5.0,298.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,402.0,0.22,-0.14,0.2,pace,0.14,,0.133
+168,Michael Bracewell,0.032,0.125,0.125,0.0,,Allrounder,2.0,1,1,unsold,0.0,945.0,214.3536585,T20I only,,,,,,,,0.19,-0.06,0.12,finger-spin,0.125,,0.018
+169,Vignesh Puthur,0.032,0.125,0.125,0.16,RR,Bowler,0.3,0,0,sold,144.0,0.0,144.0,IPL only,,72.0,,Death+Middle,spin bowler,,72.0,0.12,0.01,0.12,wrist-spin,0.125,,-0.012
+170,Rachin Ravindra,0.031,0.12,0.12,-0.02,KKR,Allrounder,2.0,1,1,sold,448.0,1303.0,743.5585366,IPL+T20I,287.0,12.0,1.0,Middle,spin bowler,Opener,149.0,0.43,-0.13,0.31,finger-spin,0.12,,0.056
+171,Tom Banton,0.031,0.12,0.12,0.0,GT,WK-Batter,2.0,1,1,sold,0.0,652.0,147.8926829,T20I only,,,,,,,,0.18,-0.05,0.11,,0.12,,0.06
+172,Arshad Khan,0.031,0.12,0.12,-0.04,GT,Bowler,1.3,0,0,retained,608.0,0.0,608.0,IPL only,78.0,250.0,8.0,Death+Middle+Powerplay,pace bowler,Lower,280.0,0.15,-0.06,0.15,pace,0.12,,0.081
+173,Rajvardhan Hangargekar,0.03,0.116,0.116,0.0,,Allrounder,0.3,0,0,unsold,0.0,0.0,0.0,thin (war_final),0.0,37.0,,,,,0.0,0.12,0.0,0.12,pace,0.116,,0.032
+174,Dilshan Madushanka,0.029,0.112,0.112,0.11,SRH,Bowler,4.6,0,0,,72.0,0.0,72.0,thin (war_final),0.0,24.0,,,pace bowler,,48.0,0.11,0.0,0.11,,0.112,,0.021
+175,Quinton de Kock,0.027,0.105,0.105,0.41,MI,WK-Batter,1.0,1,1,sold,663.0,1023.0,895.0463415,IPL+T20I,384.0,,1.0,,,Opener,279.0,0.11,0.09,0.01,,0.105,,0.098
+176,Dasun Shanaka,0.027,0.105,0.105,-0.09,RR,Allrounder,2.0,1,1,unsold,33.0,1680.0,414.0731707,T20I only,11.0,,8.0,,,Lower,22.0,0.23,-0.1,0.08,,0.105,,0.02
+177,Kumar Kartikeya,0.027,0.105,0.105,0.17,,Bowler,0.3,0,0,unsold,106.0,0.0,106.0,IPL only,5.0,48.0,8.0,Middle,spin bowler,Lower,53.0,0.09,0.02,0.1,finger-spin,0.105,,0.053
+178,Lockie Ferguson,0.026,0.102,0.102,-0.11,PBKS,Bowler,2.0,1,1,retained,430.0,610.0,568.3658537,IPL+T20I,2.0,263.0,10.5,Death+Middle+Powerplay,pace bowler,Tail,165.0,0.06,-0.05,-0.01,pace,0.102,,0.112
+179,Kuldeep Sen,0.026,0.1,0.1,0.0,RR,Bowler,0.75,1,0,sold,73.0,0.0,73.0,thin,,73.0,,Death+Middle+Powerplay,pace bowler,,,0.11,-0.03,0.12,pace,0.1,,0.026
+180,Sean Abbott,0.026,0.1,0.1,0.0,,Allrounder,2.0,1,1,unsold,0.0,570.0,129.2926829,T20I only,,,,,,,,0.13,-0.04,0.09,pace,0.1,,0.038
+181,Mitchell Owen,0.026,0.1,0.1,-0.03,PBKS,Batter,3.0,1,1,retained,4.0,320.0,76.58536585,T20I only,2.0,,3.0,,,No3,2.0,0.04,-0.02,0.02,,0.1,,0.168
+182,Gus Atkinson,0.025,0.095,0.095,0.0,,Allrounder,2.0,1,1,unsold,0.0,50.0,11.34146341,thin,,,,,,,,0.0,0.0,0.0,,0.095,,0.0
+183,Ashok Sharma,0.025,0.098,0.098,-0.36,GT,Bowler,0.9,0,0,sold,393.0,0.0,393.0,IPL only,4.0,127.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,262.0,-0.25,-0.03,-0.25,,0.098,,0.021
+184,Prashant Veer,0.023,0.09,0.09,0.16,CSK,Allrounder,14.2,0,0,sold,180.0,0.0,180.0,IPL only,48.0,12.0,7.0,Middle+Powerplay,spin bowler,Lower,120.0,0.07,0.03,0.08,,0.09,,0.034
+185,Glenn Phillips,0.021,0.08,0.08,-0.05,GT,Allrounder,2.0,1,1,retained,162.0,1301.0,457.104878,IPL+T20I,54.0,,5.0,,,Middle,108.0,0.2,-0.08,0.08,finger-spin,0.08,,0.138
+186,Madhav Tiwari,0.021,0.08,0.08,0.13,DC,Allrounder,0.4,0,0,retained,116.0,0.0,116.0,IPL only,12.0,30.0,8.0,Death+Middle,pace bowler,Lower,74.0,0.07,0.02,0.07,pace,0.08,,0.004
+187,Mujeeb Ur Rahman,0.016,0.06,0.06,-0.1,,Bowler,2.0,1,1,unsold,24.0,989.0,248.3341463,T20I only,,12.0,,Middle+Powerplay,spin bowler,,12.0,0.15,-0.07,0.04,finger-spin,0.06,,0.045
+188,Jack Edwards,0.016,0.06,0.06,0.0,CSK,Allrounder,3.0,0,1,sold,0.0,54.0,12.24878049,thin,,,,,,,,0.0,0.0,0.0,,0.06,,0.032
+189,Brydon Carse,0.013,0.052,0.052,0.0,SRH,Bowler,1.0,1,1,retained,0.0,501.0,113.6414634,T20I only,,,,,,,,0.12,-0.04,0.08,,0.052,,0.017
+190,Prithvi Shaw,0.013,0.05,0.05,0.0,DC,Batter,0.75,1,0,sold,121.0,0.0,121.0,IPL only,121.0,,1.0,,,Opener,,0.06,-0.02,0.06,,0.05,,0.042
+191,Shahbaz Ahmed,0.012,0.045,0.045,0.3,LSG,Allrounder,2.4,1,0,retained,699.0,0.0,699.0,IPL only,215.0,259.0,6.0,Middle+Powerplay,spin bowler,Lower,225.0,0.0,0.09,0.0,finger-spin,0.045,,0.098
+192,Blessing Muzarabani,0.012,0.045,0.045,0.05,KKR,Bowler,0.3,0,1,,126.0,0.0,126.0,IPL (war_final),0.0,42.0,,,pace bowler,,84.0,0.05,0.0,0.05,,0.045,,0.058
+193,Adam Milne,0.01,0.04,0.04,0.0,RR,Bowler,2.4,1,1,sold,0.0,290.0,65.7804878,T20I only,,,,,,,,0.06,-0.02,0.04,pace,0.04,,0.048
+194,Jacob Bethell,0.009,0.035,0.035,-0.19,RCB,Allrounder,2.6,1,1,retained,252.0,1203.0,524.8756098,IPL+T20I,97.0,,1.0,,,Opener,155.0,0.14,-0.1,0.03,,0.035,,0.007
+195,Ben Duckett,0.008,0.03,0.03,0.0,DC,WK-Batter,2.0,1,1,sold,0.0,255.0,57.84146341,T20I only,,,,,,,,0.05,-0.02,0.03,,0.03,,0.098
+196,Sanvir Singh,0.007,0.028,0.028,0.0,,Allrounder,0.3,0,0,unsold,12.0,0.0,12.0,thin,12.0,,10.0,,,Tail,,-0.04,0.01,-0.04,,0.028,,0.029
+197,Zakary Foulkes,0.006,0.025,0.025,0.0,CSK,Allrounder,0.75,1,1,sold,0.0,161.0,36.5195122,T20I only,,,,,,,,0.04,-0.01,0.02,,0.025,,0.006
+198,Mahipal Lomror,0.006,0.025,0.025,0.0,,Allrounder,0.5,0,0,unsold,74.0,0.0,74.0,thin,68.0,6.0,7.0,Middle,spin bowler,Lower,,0.03,-0.01,0.03,finger-spin,0.025,,0.02
+199,Anuj Rawat,0.006,0.025,0.025,0.0,GT,WK-Batter,0.3,0,0,retained,77.0,0.0,77.0,thin,77.0,,6.0,,,Lower,,0.03,-0.01,0.03,,0.025,,0.009
+200,Praveen Dubey,0.006,0.025,0.025,0.01,PBKS,Bowler,0.3,0,0,sold,24.0,0.0,24.0,thin,,12.0,,Middle,spin bowler,,12.0,0.03,-0.01,0.03,wrist-spin,0.025,,-0.013
+201,Richard Gleeson,0.005,0.02,0.02,-0.03,,Bowler,0.75,1,1,unsold,92.0,0.0,92.0,thin,2.0,69.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,21.0,0.03,-0.02,0.03,pace,0.02,,0.01
+202,Jhye Richardson,0.004,0.015,0.015,0.0,,Bowler,1.5,1,1,unsold,26.0,0.0,26.0,thin,2.0,24.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,,0.02,-0.01,0.02,pace,0.015,,0.021
+203,Ramakrishna Ghosh,0.004,0.015,0.015,0.02,CSK,Allrounder,0.3,0,0,retained,54.0,0.0,54.0,thin,,18.0,,Middle,pace bowler,,36.0,0.01,0.0,0.02,,0.015,,-0.079
+204,Riley Meredith,0.001,0.005,0.005,0.0,,Bowler,1.5,1,1,unsold,0.0,24.0,5.443902439,thin,,,,,,,,0.01,0.0,0.0,pace,0.005,,0.023
+205,Jayant Yadav,0.0,0.0,0.0,0.0,GT,Allrounder,0.75,1,0,retained,,,,prior,,,,,,,,0.0,0.0,,finger-spin,0.0,,0.0
+206,Waqar Salamkheil,0.0,0.0,0.0,0.0,,Bowler,1.0,1,1,unsold,,,189.856,SA20+CPL+MLC,,,,,,,,0.0,0.0,,,0.0,,-0.01
+207,Yash Dhull,0.0,0.0,0.0,0.0,,Batter,0.3,0,0,unsold,,,123.849,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.022
+208,Abhinav Tejrana,0.0,0.0,0.0,0.0,,Batter,0.3,0,0,unsold,,,26.766,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.02
+209,Satvik Deswal,0.0,0.0,0.0,0.0,RCB,Allrounder,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+210,Prashant Solanki,0.0,0.0,0.0,0.0,KKR,Bowler,0.3,0,0,sold,,,74.173,SMAT,,,,,,,,0.0,0.0,,wrist-spin,0.0,,0.017
+211,Srikar Bharat,0.0,0.0,0.0,0.0,,WK-Batter,0.75,1,0,unsold,,,112.507,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.025
+212,Akash Maharaj Singh,0.0,0.0,0.0,0.0,LSG,Bowler,0.3,0,0,retained,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+213,Pyla Avinash,0.0,0.0,0.0,0.0,PBKS,Batter,0.3,0,0,retained,,,22.91,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.02
+214,Harnoor Singh,0.0,0.0,0.0,0.0,PBKS,Batter,0.3,0,0,retained,,,16.785,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.0
+215,Krains Fuletra,0.0,0.0,0.0,0.0,SRH,Allrounder,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.007
+216,Izaz Sawariya,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+217,Ayush Vartak,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.031
+218,Jikku Bright,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+219,Karan Lal,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,88.69,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.043
+220,Atharva Ankolekar,0.0,0.0,0.0,0.0,MI,Allrounder,0.3,0,0,sold,,,43.778,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.001
+221,Daniel Lategan,0.0,0.0,0.0,0.0,,Batter,0.3,0,1,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+222,Utkarsh Singh,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,28.58,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.02
+223,Daksh Kamra,0.0,0.0,0.0,0.0,KKR,Allrounder,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.007
+224,Manisankar Murasingh,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,109.785,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.003
+225,Shivam Mavi,0.0,0.0,0.0,0.0,SRH,Bowler,0.75,1,0,sold,,,,prior,,,,,,,,0.0,0.0,,pace,0.0,,0.024
+226,Kamlesh Nagarkoti,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,76.895,SMAT,,,,,,,,0.0,0.0,,pace,0.0,,-0.001
+227,Ruchit Ahir,0.0,0.0,0.0,0.0,,WK-Batter,0.3,0,0,unsold,,,44.685,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.019
+228,Salman Nizar,0.0,0.0,0.0,0.0,,Batter,0.3,0,0,unsold,,,49.449,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.029
+229,Aman Rao,0.0,0.0,0.0,0.0,RR,Batter,0.3,0,0,sold,,,32.437,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.0
+230,Sarthak Ranjan,0.0,0.0,0.0,0.0,KKR,Allrounder,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.024
+231,Siddarth Yadav,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,25.405,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.014
+232,Macneil Noronha,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.005
+233,Vishal Nishad,0.0,0.0,0.0,0.0,PBKS,Bowler,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.018
+234,Money Grewal,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.025
+235,Murugan Ashwin,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,wrist-spin,0.0,,0.032
+236,Mayank Rawat,0.0,0.0,0.0,0.0,MI,Allrounder,0.3,0,0,sold,,,18.6,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.028
+237,Manan Vohra,0.0,0.0,0.0,0.0,,Batter,0.3,0,0,unsold,,,88.463,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.02
+238,Kanishk Chouhan,0.0,0.0,0.0,0.0,RCB,Allrounder,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.018
+239,Vihaan Malhotra,0.0,0.0,0.0,0.0,RCB,Bowler,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.022
+240,RS Ambrish,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.03
+241,Will Sutherland,0.0,0.0,0.0,0.0,,Allrounder,1.0,1,1,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.015
+242,Prithvi Raj Yarra,0.0,0.0,0.0,0.0,GT,Bowler,0.3,0,0,sold,,,46.273,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.0
+243,Vicky Ostwal,0.0,0.0,0.0,0.0,RCB,Allrounder,0.3,0,0,sold,,,36.746,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.041
+244,Swastik Chikara,0.0,0.0,0.0,0.0,,Batter,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.034
+245,Chama V Milind,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,115.91,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.0
+246,Ritik Tada,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+247,Aman Khan,0.0,0.0,0.0,0.0,CSK,Allrounder,0.4,0,0,sold,,,34.251,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.0
+248,Chintal Gandhi,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,26.766,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.0
+249,Irfan Umair,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.005
+250,Tejasvi Dahiya,0.0,0.0,0.0,0.0,KKR,WK-Batter,3.0,0,0,sold,,,15.198,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.058
+251,Connor Esterhuizen,0.0,0.0,0.0,0.0,,WK-Batter,0.3,0,1,unsold,,,76.668,SA20,,,,,,,,0.0,0.0,,,0.0,,-0.05
+252,Tanay Thyagarajan,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,118.405,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.011
+253,Ravi Singh,0.0,0.0,0.0,0.0,RR,WK-Batter,0.95,0,0,sold,,,28.58,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.023
+254,Ajay Jadav Mandal,0.0,0.0,0.0,0.0,DC,Allrounder,0.3,0,0,retained,,,109.105,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.0
+255,Tripurana Vijay,0.0,0.0,0.0,0.0,DC,Bowler,0.3,0,0,retained,,,42.19,SMAT,,,,,,,,0.0,0.0,,,0.0,,-0.012
+256,Arjun Tendulkar,0.0,0.0,0.0,0.0,LSG,Allrounder,0.3,0,0,traded,14.0,0.0,14.0,thin,,14.0,,Powerplay,pace bowler,,,0.0,0.0,0.0,pace,0.0,,0.048
+257,Matthew Breetzke,0.0,0.0,0.0,0.0,LSG,WK-Batter,0.75,1,1,retained,24.0,132.0,53.94146341,T20I only,12.0,,2.0,,,Opener,12.0,0.0,0.0,0.0,,0.0,,-0.044
+258,Atharva Taide,0.0,0.0,0.0,-0.04,,Batter,0.3,0,0,unsold,58.0,0.0,58.0,thin,48.0,1.0,1.0,Death,spin bowler,Opener,9.0,0.01,-0.02,0.01,finger-spin,0.0,,0.043
+259,Shreyas Gopal,0.0,0.0,0.0,0.0,CSK,Bowler,0.3,0,0,retained,42.0,0.0,42.0,thin,,42.0,,Middle,spin bowler,,,0.0,0.0,0.0,wrist-spin,0.0,,0.012
+260,Gurnoor Brar,0.0,0.0,0.0,0.0,GT,Bowler,1.3,0,0,retained,,,31.529,SMAT,,,,,,,,0.0,0.0,,pace,0.0,,-0.009
+261,Shivam Shukla,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,87.329,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.004
+262,Wahidullah Zadran,0.0,0.0,0.0,0.0,,Bowler,0.3,0,1,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+263,Sushant Mishra,0.0,0.0,0.0,0.0,RR,Bowler,0.9,0,0,sold,,,79.39,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.002
+264,Naman Tiwari,0.0,0.0,0.0,0.0,LSG,Bowler,1.0,0,0,sold,,,24.951,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.007
+265,Raj Limbani,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,34.251,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.002
+266,Tushar Raheja,0.0,0.0,0.0,0.0,,WK-Batter,0.3,0,0,unsold,,,20.868,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.079
+267,Vansh Bedi,0.0,0.0,0.0,0.0,,WK-Batter,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.017
+268,Eden Apple Tom,0.0,0.0,0.0,0.0,,Allrounder,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+269,Aarya Desai,0.0,0.0,0.0,0.0,,Batter,0.3,0,0,unsold,,,107.063,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.014
+270,KM Asif,0.0,0.0,0.0,0.0,,Bowler,0.4,0,0,unsold,,,27.9,SMAT,,,,,,,,0.0,0.0,,pace,0.0,,0.014
+271,Mohammed Salahuddin Izhar,0.0,0.0,0.0,0.0,MI,Bowler,0.3,0,0,sold,,,26.766,SMAT,,,,,,,,0.0,0.0,,,0.0,,0.0
+272,Onkar Tukaram Tarmale,0.0,0.0,0.0,0.0,SRH,Bowler,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+273,Tejas Baroka,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.04
+274,KC Cariappa,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,88.01,SMAT,,,,,,,,0.0,0.0,,wrist-spin,0.0,,-0.029
+275,Mohit Rathee,0.0,0.0,0.0,0.0,,Bowler,0.3,0,0,unsold,,,32.663,SMAT,,,,,,,,0.0,0.0,,wrist-spin,0.0,,-0.019
+276,Dan Lawrence,0.0,0.0,0.0,0.0,,Allrounder,2.0,1,1,unsold,,,139.954,SA20+Hundred,,,,,,,,0.0,0.0,,,0.0,,0.031
+277,Mangesh Yadav,0.0,0.0,0.0,0.0,RCB,Allrounder,5.2,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.006
+278,Nathan Smith,0.0,0.0,0.0,0.0,,Allrounder,0.75,1,1,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.002
+279,Amit Kumar,0.0,0.0,0.0,0.0,SRH,Bowler,0.3,0,0,sold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,-0.004
+280,Dheeraj Kumar,0.0,0.0,0.0,0.0,,Batter,0.3,0,0,unsold,,,,prior,,,,,,,,0.0,0.0,,,0.0,,0.0
+281,Akshat Raghuwanshi,-0.001,-0.005,-0.005,-0.08,LSG,Batter,2.2,0,0,sold,75.0,0.0,75.0,thin,25.0,,6.0,,,Lower,50.0,0.01,-0.03,0.01,,-0.005,,-0.066
+282,Gerald Coetzee,-0.004,-0.015,-0.015,-0.05,,Bowler,2.0,1,1,unsold,390.0,311.0,460.5439024,IPL+T20I,33.0,274.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,83.0,0.01,-0.02,-0.02,pace,-0.015,,0.024
+283,Anmolpreet Singh,-0.004,-0.015,-0.015,0.0,,Batter,0.3,0,0,unsold,6.0,0.0,6.0,thin,6.0,,3.0,,,No3,,-0.02,0.01,-0.02,,-0.015,,0.031
+284,MS Dhoni,-0.004,-0.015,-0.015,0.3,CSK,WK-Batter,4.0,0,0,retained,363.0,0.0,363.0,IPL only,218.0,,8.0,,,Lower,145.0,0.43,-0.04,0.44,,-0.015,,-0.002
+285,Luke Wood,-0.01,-0.04,-0.04,0.0,GT,Bowler,0.75,1,1,sold,40.0,395.0,129.597561,T20I only,3.0,37.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,,-0.02,0.01,-0.07,pace,-0.04,,-0.017
+286,Vishnu Vinod,-0.012,-0.045,-0.045,0.0,PBKS,WK-Batter,0.95,0,0,retained,0.0,0.0,0.0,thin (war_final),0.0,0.0,6.0,,,Middle,0.0,-0.05,0.0,-0.05,,-0.045,,-0.037
+287,Umran Malik,-0.013,-0.05,-0.05,0.0,KKR,Bowler,0.75,1,0,retained,6.0,0.0,6.0,thin,,6.0,,Middle,pace bowler,,,-0.06,0.02,-0.06,pace,-0.05,,-0.024
+288,Alzarri Joseph,-0.014,-0.055,-0.055,0.0,,Bowler,2.0,1,1,unsold,58.0,732.0,224.0390244,T20I only,,58.0,,Death+Middle+Powerplay,pace bowler,,,-0.03,0.01,-0.09,pace,-0.055,,-0.012
+289,Wanindu Hasaranga,-0.019,-0.075,-0.075,-0.31,LSG,Allrounder,2.0,1,1,sold,522.0,1633.0,892.4121951,IPL+T20I,15.0,246.0,6.0,Middle,spin bowler,Lower,261.0,0.05,-0.11,-0.09,wrist-spin,-0.075,,0.139
+290,Ramandeep Singh,-0.021,-0.08,-0.08,-0.17,KKR,Allrounder,4.0,1,0,retained,388.0,26.0,393.897561,IPL only,165.0,20.0,8.0,Death+Middle,pace bowler,Lower,203.0,-0.06,-0.03,-0.07,pace,-0.08,,0.042
+291,Gurjapneet Singh,-0.023,-0.09,-0.09,-0.05,CSK,Bowler,2.2,0,0,retained,327.0,0.0,327.0,IPL only,,109.0,,Death+Middle,pace bowler,,218.0,-0.1,0.02,-0.1,,-0.09,,0.009
+292,Wiaan Mulder,-0.028,-0.11,-0.11,-0.08,,Allrounder,1.0,1,1,unsold,34.0,101.0,56.9097561,T20I only,11.0,6.0,9.0,Death,pace bowler,Tail,17.0,-0.11,0.01,-0.12,pace,-0.11,,-0.069
+293,Tanush Kotian,-0.032,-0.125,-0.125,0.0,,Allrounder,0.3,0,0,unsold,31.0,0.0,31.0,thin,31.0,,2.0,,,Opener,,-0.15,0.05,-0.15,,-0.125,,-0.026
+294,Mayank Dagar,-0.032,-0.125,-0.125,0.0,,Allrounder,0.3,0,0,unsold,72.0,0.0,72.0,thin,1.0,71.0,9.0,Middle,spin bowler,Tail,,-0.14,0.04,-0.15,finger-spin,-0.125,,-0.018
+295,Tim Seifert,-0.032,-0.125,-0.125,-0.5,KKR,WK-Batter,1.5,1,1,sold,54.0,1497.0,393.5634146,T20I only,18.0,,1.0,,,Opener,36.0,0.04,-0.16,-0.13,,-0.125,,0.06
+296,Navdeep Saini,-0.033,-0.128,-0.128,-0.13,KKR,Bowler,2.6,0,0,,54.0,0.0,54.0,thin (war_final),0.0,18.0,,,pace bowler,,36.0,-0.13,0.0,-0.13,pace,-0.128,,0.008
+297,Rahul Tripathi,-0.039,-0.15,-0.15,-0.34,KKR,Batter,0.75,1,0,sold,229.0,0.0,229.0,IPL only,172.0,,3.0,,,No3,57.0,-0.11,-0.07,-0.12,,-0.15,,-0.019
+298,Kwena Maphaka,-0.039,-0.15,-0.15,-0.15,RR,Bowler,1.5,1,1,retained,100.0,741.0,268.0804878,IPL+T20I,2.0,66.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,32.0,-0.1,-0.02,-0.18,pace,-0.15,,-0.01
+299,Ravichandran Smaran,-0.04,-0.153,-0.153,-0.15,SRH,Batter,0.3,0,0,retained,57.0,0.0,57.0,thin (war_final),19.0,0.0,4.5,,,Middle,38.0,-0.15,0.0,-0.15,,-0.153,,0.022
+300,Chetan Sakariya,-0.04,-0.155,-0.155,-0.14,,Bowler,0.75,1,0,unsold,36.0,0.0,36.0,thin,,18.0,,Middle+Powerplay,pace bowler,,18.0,-0.16,0.01,-0.16,pace,-0.155,,-0.006
+301,Raj Bawa,-0.044,-0.168,-0.168,-0.17,MI,Allrounder,0.3,0,0,retained,107.0,0.0,107.0,IPL (war_final),18.0,19.0,7.0,,pace bowler,Lower,70.0,-0.17,0.0,-0.17,,-0.168,,-0.064
+302,Dushmantha Chameera,-0.045,-0.175,-0.175,-0.19,DC,Bowler,0.75,1,1,retained,297.0,1303.0,592.5585366,IPL+T20I,17.0,133.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,147.0,-0.1,-0.03,-0.22,pace,-0.175,,0.035
+303,Ben Dwarshuis,-0.053,-0.205,-0.205,-0.33,PBKS,Allrounder,4.4,1,1,sold,72.0,765.0,245.5243902,T20I only,,24.0,,Death+Middle,pace bowler,,48.0,-0.15,-0.05,-0.21,,-0.205,,0.018
+304,Yudhvir Singh,-0.058,-0.225,-0.225,-0.05,RR,Bowler,0.35,0,0,retained,172.0,0.0,172.0,IPL (war_final),14.0,91.0,9.0,Middle+Powerplay,pace bowler,Lower,67.0,-0.22,0.0,-0.22,pace,-0.225,,-0.057
+305,David Payne,-0.06,-0.232,-0.232,-0.23,SRH,Bowler,0.3,0,0,,105.0,0.0,105.0,IPL (war_final),5.0,30.0,10.0,,pace bowler,Lower,70.0,-0.23,0.0,-0.23,,-0.232,,0.013
+306,Robin Minz,-0.061,-0.235,-0.235,-0.23,MI,WK-Batter,0.65,0,0,retained,42.0,0.0,42.0,thin,19.0,,6.0,,,Lower,23.0,-0.23,0.0,-0.24,,-0.235,,-0.083
+307,Kumar Kushagra,-0.067,-0.26,-0.26,-0.24,GT,WK-Batter,0.65,0,0,retained,49.0,0.0,49.0,thin,21.0,,2.0,,,Opener,28.0,-0.26,0.01,-0.27,,-0.26,,0.013
+308,Kyle Jamieson,-0.075,-0.29,-0.29,-0.5,DC,Bowler,2.0,1,1,sold,355.0,735.0,521.7195122,IPL+T20I,18.0,132.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,205.0,-0.21,-0.09,-0.28,pace,-0.29,,-0.002
+309,Sahil Parakh,-0.076,-0.295,-0.295,-0.36,DC,Batter,0.3,0,0,sold,24.0,0.0,24.0,thin,8.0,,3.0,,,No3,16.0,-0.28,-0.02,-0.29,,-0.295,,-0.008
+310,George Linde,-0.076,-0.295,-0.295,-0.3,LSG,Allrounder,0.3,0,0,,174.0,0.0,174.0,IPL (war_final),21.0,37.0,8.0,Middle,spin bowler,Lower,116.0,-0.3,0.0,-0.3,,-0.295,,-0.003
+311,Arshin Kulkarni,-0.08,-0.31,-0.31,-0.17,LSG,Allrounder,0.3,0,0,retained,80.0,0.0,80.0,thin,32.0,,2.0,,,Opener,48.0,-0.33,0.05,-0.34,,-0.31,,-0.094
+312,Spencer Johnson,-0.083,-0.32,-0.32,-0.24,,Bowler,1.5,1,1,unsold,247.0,116.0,273.3121951,IPL+T20I,11.0,164.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,72.0,-0.32,0.02,-0.34,pace,-0.32,,0.024
+313,Manav Suthar,-0.085,-0.33,-0.33,-0.26,GT,Allrounder,0.3,0,0,retained,122.0,0.0,122.0,IPL only,2.0,48.0,9.0,Death+Middle+Powerplay,spin bowler,Tail,72.0,-0.34,0.02,-0.34,finger-spin,-0.33,,-0.059
+314,Yash Thakur,-0.087,-0.335,-0.335,-0.16,PBKS,Bowler,1.6,0,0,retained,369.0,0.0,369.0,IPL only,,279.0,,Death+Middle+Powerplay,pace bowler,,90.0,-0.36,0.06,-0.37,pace,-0.335,,-0.019
+315,Krish Bhagat,-0.088,-0.341,-0.341,-0.34,MI,Allrounder,0.3,0,0,,171.0,0.0,171.0,IPL (war_final),21.0,36.0,8.5,,pace bowler,Lower,114.0,-0.34,0.0,-0.34,,-0.341,,-0.054
+316,Matthew Short,-0.089,-0.345,-0.345,-0.31,CSK,Allrounder,1.5,1,1,sold,168.0,499.0,281.1878049,IPL+T20I,37.0,19.0,4.0,Powerplay,spin bowler,Middle,112.0,-0.32,0.0,-0.37,finger-spin,-0.345,,0.08
+317,Akash Madhwal,-0.091,-0.35,-0.35,-0.17,,Bowler,0.3,0,0,unsold,314.0,0.0,314.0,IPL only,14.0,201.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,99.0,-0.38,0.06,-0.38,pace,-0.35,,-0.031
+318,Zeeshan Ansari,-0.091,-0.35,-0.35,-0.2,DC,Bowler,0.4,0,0,retained,408.0,0.0,408.0,IPL only,,204.0,,Middle,spin bowler,,204.0,-0.37,0.05,-0.38,wrist-spin,-0.35,,0.018
+319,Musheer Khan,-0.095,-0.365,-0.365,-0.46,PBKS,Allrounder,0.3,0,0,retained,30.0,0.0,30.0,thin,3.0,12.0,8.0,Middle,spin bowler,Lower,15.0,-0.34,-0.04,-0.35,finger-spin,-0.365,,-0.058
+320,Abhinav Manohar,-0.095,-0.365,-0.365,-0.03,,Batter,0.3,0,0,unsold,138.0,0.0,138.0,IPL only,77.0,,7.0,,,Lower,61.0,-0.42,0.12,-0.43,,-0.365,,-0.101
+321,Fazalhaq Farooqi,-0.096,-0.37,-0.37,-0.36,,Bowler,1.0,1,1,unsold,208.0,738.0,375.4,IPL+T20I,2.0,102.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,104.0,-0.33,-0.01,-0.4,pace,-0.37,,-0.011
+322,Rahul Chahar,-0.101,-0.39,-0.39,-0.23,CSK,Bowler,5.2,1,0,sold,286.0,0.0,286.0,IPL only,15.0,217.0,10.0,Death+Middle,spin bowler,Tail,54.0,-0.41,0.05,-0.42,wrist-spin,-0.39,,-0.004
+323,Deepak Hooda,-0.101,-0.39,-0.39,-0.37,,Allrounder,0.75,1,0,unsold,217.0,0.0,217.0,IPL only,146.0,24.0,4.0,Middle,spin bowler,Middle,47.0,-0.39,0.01,-0.4,finger-spin,-0.39,,-0.073
+324,Matt Henry,-0.102,-0.395,-0.395,-0.55,CSK,Bowler,2.0,1,1,sold,282.0,1239.0,563.0414634,IPL+T20I,10.0,132.0,10.0,Middle+Powerplay,pace bowler,Tail,140.0,-0.29,-0.08,-0.42,pace,-0.395,,-0.001
+325,Danish Malewar,-0.113,-0.435,-0.435,-0.53,MI,Batter,0.3,0,0,sold,15.0,0.0,15.0,thin,5.0,,2.0,,,Opener,10.0,-0.41,-0.04,-0.42,,-0.435,,-0.093
+326,Simarjeet Singh,-0.119,-0.46,-0.46,-0.6,,Bowler,0.3,0,0,unsold,208.0,0.0,208.0,IPL only,7.0,133.0,11.0,Death+Middle+Powerplay,pace bowler,Tail,68.0,-0.43,-0.05,-0.44,pace,-0.46,,-0.033
+327,Auqib Nabi,-0.125,-0.483,-0.483,-0.48,DC,Allrounder,8.4,0,0,sold,219.0,0.0,219.0,IPL (war_final),4.0,69.0,8.5,Powerplay,pace bowler,Lower,146.0,-0.48,0.0,-0.48,,-0.483,,-0.028
+328,Akash Deep,-0.142,-0.55,-0.55,-0.39,KKR,Bowler,1.0,1,0,sold,255.0,0.0,255.0,IPL only,4.0,135.0,9.5,Death+Middle+Powerplay,pace bowler,Tail,116.0,-0.57,0.05,-0.58,pace,-0.55,,-0.098
+329,Shardul Thakur,-0.166,-0.64,-0.64,-0.41,MI,Allrounder,2.0,1,0,traded,953.0,0.0,953.0,IPL only,48.0,482.0,8.0,Death+Middle+Powerplay,pace bowler,Lower,423.0,-0.67,0.08,-0.69,pace,-0.64,,-0.09
+330,Abhinandan Singh,-0.168,-0.65,-0.65,-0.67,RCB,Bowler,0.3,0,0,retained,174.0,0.0,174.0,IPL only,,58.0,,Death+Middle+Powerplay,pace bowler,,116.0,-0.64,-0.01,-0.65,,-0.65,,-0.034
+331,Anrich Nortje,-0.171,-0.66,-0.66,-0.42,LSG,Bowler,2.0,1,1,sold,300.0,561.0,427.2512195,IPL+T20I,9.0,199.0,10.0,Death+Middle+Powerplay,pace bowler,Tail,92.0,-0.66,0.07,-0.73,pace,-0.66,,0.0
+332,Avesh Khan,-0.175,-0.675,-0.675,-0.66,LSG,Bowler,9.75,1,0,retained,1389.0,137.0,1420.07561,IPL+T20I,23.0,762.0,9.0,Death+Middle+Powerplay,pace bowler,Tail,604.0,-0.66,0.0,-0.69,pace,-0.675,,0.06
+333,Ravi Bishnoi,-0.176,-0.68,-0.68,-1.01,RR,Bowler,7.2,1,0,sold,1224.0,781.0,1401.153659,IPL+T20I,25.0,641.0,8.0,Middle,spin bowler,Lower,558.0,-1.07,0.02,-1.17,wrist-spin,-0.68,,-0.009
+334,Mayank Markande,-0.176,-0.68,-0.68,-0.43,MI,Bowler,0.3,1,0,traded,223.0,0.0,223.0,IPL only,,163.0,,Middle,spin bowler,,60.0,-0.72,0.09,-0.73,wrist-spin,-0.68,,-0.046
