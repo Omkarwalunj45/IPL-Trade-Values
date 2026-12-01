@@ -10,7 +10,7 @@
         {
           "player": "Manimaran Siddharth",
           "to": "RR",
-          "pWAR": 0.17,
+          "pWAR": 0.081,
           "salary": 0.75,
           "market": 0.84,
           "surplus": 0.09,
@@ -20,7 +20,7 @@
         {
           "player": "Mohammed Shami",
           "to": "RR",
-          "pWAR": 1.725,
+          "pWAR": 0.389,
           "salary": 8.0,
           "market": 7.35,
           "surplus": -0.65,
@@ -30,7 +30,7 @@
         {
           "player": "Sam Curran",
           "to": "LSG",
-          "pWAR": 2.08,
+          "pWAR": 0.285,
           "salary": 2.4,
           "market": 6.75,
           "surplus": 4.35,
@@ -41,29 +41,29 @@
       "rows": [
         {
           "team": "LSG",
-          "xii_no": 20.74,
-          "xii_yes": 20.49,
-          "top4_no": 30.5,
-          "top4_yes": 29.5,
-          "title_no": 6.4,
-          "title_yes": 6.3,
-          "purse_no": 39.1,
-          "purse_yes": 47.45,
-          "assets": 6.91,
-          "util": 0.51
+          "xii_no": 4.8,
+          "xii_yes": 4.56,
+          "top4_no": 31.6,
+          "top4_yes": 28.5,
+          "title_no": 8.1,
+          "title_yes": 7.0,
+          "purse_no": 31.75,
+          "purse_yes": 39.35,
+          "assets": 6.03,
+          "util": -0.08
         },
         {
           "team": "RR",
-          "xii_no": 25.44,
-          "xii_yes": 25.62,
-          "top4_no": 41.8,
-          "top4_yes": 42.5,
-          "title_no": 10.7,
-          "title_yes": 11.1,
-          "purse_no": 33.4,
-          "purse_yes": 27.05,
-          "assets": -4.91,
-          "util": 0.42
+          "xii_no": 6.02,
+          "xii_yes": 6.08,
+          "top4_no": 47.9,
+          "top4_yes": 49.1,
+          "title_no": 12.3,
+          "title_yes": 13.3,
+          "purse_no": 44.4,
+          "purse_yes": 38.05,
+          "assets": -4.03,
+          "util": 0.85
         }
       ]
     },
@@ -77,7 +77,7 @@
         {
           "player": "Harshal Patel",
           "to": "GT",
-          "pWAR": 0.21,
+          "pWAR": 0.161,
           "salary": 4.0,
           "market": 5.22,
           "surplus": 1.22,
@@ -88,29 +88,29 @@
       "rows": [
         {
           "team": "GT",
-          "xii_no": 29.84,
-          "xii_yes": 29.84,
-          "top4_no": 55.7,
-          "top4_yes": 55.7,
-          "title_no": 16.4,
-          "title_yes": 16.4,
-          "purse_no": 12.75,
-          "purse_yes": 8.75,
-          "assets": 1.22,
-          "util": 0.12
+          "xii_no": 6.31,
+          "xii_yes": 6.31,
+          "top4_no": 52.9,
+          "top4_yes": 53.1,
+          "title_no": 15.1,
+          "title_yes": 15.2,
+          "purse_no": 17.05,
+          "purse_yes": 13.05,
+          "assets": 2.06,
+          "util": 0.25
         },
         {
           "team": "SRH",
-          "xii_no": 27.37,
-          "xii_yes": 27.37,
-          "top4_no": 47.3,
-          "top4_yes": 47.3,
-          "title_no": 13.1,
-          "title_yes": 13.1,
-          "purse_no": 32.15,
-          "purse_yes": 40.15,
-          "assets": 2.78,
-          "util": 0.55
+          "xii_no": 5.69,
+          "xii_yes": 5.69,
+          "top4_no": 43.0,
+          "top4_yes": 43.0,
+          "title_no": 11.1,
+          "title_yes": 11.1,
+          "purse_no": 21.8,
+          "purse_yes": 21.8,
+          "assets": 1.94,
+          "util": 0.19
         }
       ]
     },
@@ -124,7 +124,7 @@
         {
           "player": "Arshdeep Singh",
           "to": "MI",
-          "pWAR": 2.879,
+          "pWAR": 0.589,
           "salary": 18.0,
           "market": 9.8,
           "surplus": -8.2,
@@ -134,7 +134,7 @@
         {
           "player": "Hardik Pandya",
           "to": "PBKS",
-          "pWAR": 1.3,
+          "pWAR": 0.253,
           "salary": 18.0,
           "market": 6.81,
           "surplus": -11.19,
@@ -145,29 +145,29 @@
       "rows": [
         {
           "team": "MI",
-          "xii_no": 24.86,
-          "xii_yes": 28.54,
-          "top4_no": 40.9,
-          "top4_yes": 51.5,
-          "title_no": 9.7,
-          "title_yes": 13.9,
-          "purse_no": 34.25,
-          "purse_yes": 32.6,
-          "assets": 1.34,
-          "util": 6.28
+          "xii_no": 5.37,
+          "xii_yes": 6.16,
+          "top4_no": 39.1,
+          "top4_yes": 49.9,
+          "title_no": 9.5,
+          "title_yes": 12.7,
+          "purse_no": 48.2,
+          "purse_yes": 30.2,
+          "assets": 0.22,
+          "util": 2.78
         },
         {
           "team": "PBKS",
-          "xii_no": 26.27,
-          "xii_yes": 22.96,
-          "top4_no": 45.1,
-          "top4_yes": 35.1,
-          "title_no": 11.4,
-          "title_yes": 7.3,
-          "purse_no": 18.6,
-          "purse_yes": 18.6,
-          "assets": -2.99,
-          "util": -5.68
+          "xii_no": 5.35,
+          "xii_yes": 5.09,
+          "top4_no": 38.9,
+          "top4_yes": 34.3,
+          "title_no": 8.7,
+          "title_yes": 6.9,
+          "purse_no": 13.8,
+          "purse_yes": 13.8,
+          "assets": -1.87,
+          "util": -1.19
         }
       ]
     },
@@ -181,7 +181,7 @@
         {
           "player": "Jack Edwards",
           "to": "CSK",
-          "pWAR": 0.06,
+          "pWAR": -0.049,
           "salary": 3.0,
           "market": -1.27,
           "surplus": -4.27,
@@ -191,7 +191,7 @@
         {
           "player": "Khaleel Ahmed",
           "to": "SRH",
-          "pWAR": 1.76,
+          "pWAR": 0.385,
           "salary": 4.8,
           "market": 7.39,
           "surplus": 2.59,
@@ -201,7 +201,7 @@
         {
           "player": "Liam Livingstone",
           "to": "CSK",
-          "pWAR": 0.89,
+          "pWAR": 0.133,
           "salary": 6.0,
           "market": 3.8,
           "surplus": -2.2,
@@ -211,7 +211,7 @@
         {
           "player": "Nathan Ellis",
           "to": "SRH",
-          "pWAR": 1.06,
+          "pWAR": 0.181,
           "salary": 2.0,
           "market": 3.9,
           "surplus": 1.9,
@@ -222,29 +222,29 @@
       "rows": [
         {
           "team": "CSK",
-          "xii_no": 22.53,
-          "xii_yes": 21.04,
-          "top4_no": 34.6,
-          "top4_yes": 29.5,
-          "title_no": 6.1,
-          "title_yes": 4.3,
-          "purse_no": 30.25,
-          "purse_yes": 28.05,
-          "assets": -10.96,
-          "util": -3.05
+          "xii_no": 4.78,
+          "xii_yes": 4.74,
+          "top4_no": 30.4,
+          "top4_yes": 30.3,
+          "title_no": 5.0,
+          "title_yes": 4.7,
+          "purse_no": 28.55,
+          "purse_yes": 26.35,
+          "assets": -10.75,
+          "util": -0.8
         },
         {
           "team": "SRH",
-          "xii_no": 26.0,
-          "xii_yes": 27.28,
-          "top4_no": 43.7,
-          "top4_yes": 46.9,
+          "xii_no": 5.76,
+          "xii_yes": 5.69,
+          "top4_no": 43.8,
+          "top4_yes": 43.6,
           "title_no": 12.1,
-          "title_yes": 13.7,
-          "purse_no": 22.95,
-          "purse_yes": 32.15,
-          "assets": 17.96,
-          "util": 4.3
+          "title_yes": 11.4,
+          "purse_no": 28.6,
+          "purse_yes": 24.8,
+          "assets": 17.75,
+          "util": 1.74
         }
       ]
     },
@@ -258,7 +258,7 @@
         {
           "player": "T Natarajan",
           "to": "SRH",
-          "pWAR": 0.18,
+          "pWAR": 0.136,
           "salary": 5.0,
           "market": 5.78,
           "surplus": 0.78,
@@ -268,7 +268,7 @@
         {
           "player": "Zeeshan Ansari",
           "to": "DC",
-          "pWAR": -0.35,
+          "pWAR": -0.029,
           "salary": 0.4,
           "market": 0.08,
           "surplus": -0.32,
@@ -279,29 +279,29 @@
       "rows": [
         {
           "team": "SRH",
-          "xii_no": 26.01,
-          "xii_yes": 26.0,
-          "top4_no": 43.7,
-          "top4_yes": 43.7,
-          "title_no": 12.3,
-          "title_yes": 12.1,
-          "purse_no": 27.55,
-          "purse_yes": 22.95,
-          "assets": 1.12,
-          "util": 0.4
+          "xii_no": 5.77,
+          "xii_yes": 5.76,
+          "top4_no": 43.4,
+          "top4_yes": 43.8,
+          "title_no": 12.1,
+          "title_yes": 12.0,
+          "purse_no": 33.2,
+          "purse_yes": 28.6,
+          "assets": 1.38,
+          "util": 0.5
         },
         {
           "team": "DC",
-          "xii_no": 17.54,
-          "xii_yes": 17.31,
-          "top4_no": 22.1,
-          "top4_yes": 21.5,
-          "title_no": 3.0,
-          "title_yes": 2.7,
-          "purse_no": 29.15,
-          "purse_yes": 39.5,
-          "assets": 4.63,
-          "util": 0.74
+          "xii_no": 3.79,
+          "xii_yes": 3.73,
+          "top4_no": 20.5,
+          "top4_yes": 19.7,
+          "title_no": 3.2,
+          "title_yes": 2.9,
+          "purse_no": 24.25,
+          "purse_yes": 34.6,
+          "assets": 4.37,
+          "util": 0.68
         }
       ]
     },
@@ -315,7 +315,7 @@
         {
           "player": "Rishabh Pant",
           "to": "DC",
-          "pWAR": 1.058,
+          "pWAR": 0.213,
           "salary": 15.0,
           "market": 8.89,
           "surplus": -6.11,
@@ -325,7 +325,7 @@
         {
           "player": "Kuldeep Yadav",
           "to": "LSG",
-          "pWAR": 1.185,
+          "pWAR": 0.379,
           "salary": 13.5,
           "market": 6.92,
           "surplus": -6.58,
@@ -336,29 +336,29 @@
       "rows": [
         {
           "team": "DC",
-          "xii_no": 17.78,
-          "xii_yes": 17.54,
-          "top4_no": 22.6,
-          "top4_yes": 22.1,
-          "title_no": 3.2,
-          "title_yes": 2.9,
-          "purse_no": 30.9,
-          "purse_yes": 29.15,
-          "assets": -0.02,
-          "util": 0.37
+          "xii_no": 3.88,
+          "xii_yes": 3.79,
+          "top4_no": 22.1,
+          "top4_yes": 20.5,
+          "title_no": 3.5,
+          "title_yes": 3.2,
+          "purse_no": 26.0,
+          "purse_yes": 24.25,
+          "assets": -0.88,
+          "util": -0.04
         },
         {
           "team": "LSG",
-          "xii_no": 19.61,
-          "xii_yes": 20.71,
-          "top4_no": 27.1,
-          "top4_yes": 29.7,
-          "title_no": 5.2,
-          "title_yes": 6.1,
-          "purse_no": 25.6,
-          "purse_yes": 39.1,
-          "assets": 11.77,
-          "util": 2.96
+          "xii_no": 4.53,
+          "xii_yes": 4.81,
+          "top4_no": 28.5,
+          "top4_yes": 31.1,
+          "title_no": 6.4,
+          "title_yes": 7.6,
+          "purse_no": 45.25,
+          "purse_yes": 31.75,
+          "assets": 12.63,
+          "util": 2.26
         }
       ]
     },
